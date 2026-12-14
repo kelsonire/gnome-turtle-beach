@@ -1,0 +1,13 @@
+.kone-battery-label.low {
+    color: #ff7b63;
+    font-weight: bold;
+}
+
+.kone-battery-label.stale {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.kone-battery-status {
+    max-width: 24em;
+    font-size: 0.9em;
+}

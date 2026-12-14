@@ -1,0 +1,7 @@
+{
+  "uuid": "kone-xp-air-battery@local",
+  "name": "Kone XP Air Battery",
+  "description": "Show the battery level of a Turtle Beach (ROCCAT) Kone XP Air mouse in the GNOME top bar.",
+  "shell-version": ["50"],
+  "version": 1
+}

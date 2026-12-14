@@ -1,0 +1,5 @@
+# Turtle Beach (ROCCAT) Kone XP Air: wireless receiver (10f5:5017), USB cable (10f5:5015),
+# and charging dock (10f5:5019). Give the active local desktop user access to their hidraw nodes.
+ACTION!="remove", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="10f5", ATTRS{idProduct}=="5017", TAG+="uaccess"
+ACTION!="remove", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="10f5", ATTRS{idProduct}=="5015", TAG+="uaccess"
+ACTION!="remove", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="10f5", ATTRS{idProduct}=="5019", TAG+="uaccess"
